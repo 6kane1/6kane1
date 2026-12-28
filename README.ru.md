@@ -5,12 +5,11 @@
 
 [English](README.md) · **Русский** · [domainos.dev](https://domainos.dev/ru/) · [Discord](https://discord.gg/wBGsV7WEpm)
 
-Я делаю [**Domain OS**](https://github.com/6kane1/DomainOS/blob/main/README.ru.md), плейбук для Windows 11 Pro (25H2, 26H2), и две программы к нему.
+Я делаю Domain OS, плейбук для Windows 11 Pro (25H2, 26H2), и две программы к нему.
 
-| | |
-|---|---|
-| [Domain OS](https://github.com/6kane1/DomainOS/blob/main/README.ru.md) | Файлы задач с каждым параметром реестра, службой и приложением, которые меняет плейбук, и **Domain OS Setup**: он ставит, проверяет, обновляет и откатывает эти изменения. PowerShell, C++, Python. |
-| [Toolbox](https://github.com/6kane1/DomainScheduler/blob/main/README.ru.md) | Выставляет приоритеты собственных потоков игры по правилам и возвращает их, когда игра закрывается. Ядро на Rust, окно на C++20. Без драйвера и внедрения. |
+[**Domain OS**](https://github.com/6kane1/DomainOS/blob/main/README.ru.md): файлы задач с каждым параметром реестра, службой и приложением, которые меняет плейбук, и Domain OS Setup, который ставит, проверяет, обновляет и откатывает эти изменения. PowerShell, C++, Python.
+
+[**Toolbox**](https://github.com/6kane1/DomainScheduler/blob/main/README.ru.md): выставляет приоритеты собственных потоков игры по правилам и возвращает их, когда игра закрывается. Без драйвера и внедрения. Ядро на Rust, окно на C++20.
 
 ```diff
   HKLM\SYSTEM\CurrentControlSet\Control\GraphicsDrivers

@@ -5,12 +5,11 @@
 
 **English** · [Русский](README.ru.md) · [domainos.dev](https://domainos.dev/) · [Discord](https://discord.gg/wBGsV7WEpm)
 
-I write [**Domain OS**](https://github.com/6kane1/DomainOS), a playbook for Windows 11 Pro (25H2, 26H2), and the two programs around it.
+I write Domain OS, a playbook for Windows 11 Pro (25H2, 26H2), and the two programs that belong to it.
 
-| | |
-|---|---|
-| [Domain OS](https://github.com/6kane1/DomainOS) | Task files with every registry value, service and app the playbook changes, and **Domain OS Setup**, which installs, checks, updates and undoes them. PowerShell, C++, Python. |
-| [Toolbox](https://github.com/6kane1/DomainScheduler) | Sets the priorities of a game's own threads by rules and puts them back when the game closes. Rust core, C++20 window. No driver, no injection. |
+[**Domain OS**](https://github.com/6kane1/DomainOS) holds the task files with every registry value, service and app the playbook changes, and Domain OS Setup, which installs, checks, updates and undoes them. PowerShell, C++, Python.
+
+[**Toolbox**](https://github.com/6kane1/DomainScheduler) sets the priorities of a game's own threads by rules and puts them back when the game closes. No driver, no injection. Rust core, C++20 window.
 
 ```diff
   HKLM\SYSTEM\CurrentControlSet\Control\GraphicsDrivers
