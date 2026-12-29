@@ -17,6 +17,6 @@
 + HwSchMode = 2
 ```
 
-Так опубликовано каждое изменение, вместе с причиной, проверкой и откатом: [все изменения](https://domainos.dev/ru/changes.html). Как под игрой работают планировщик Windows, прерывания и путь мыши, с условиями замеров: [статьи](https://domainos.dev/ru/articles.html).
+Так опубликовано каждое изменение, вместе с причиной, проверкой и откатом: [все изменения](https://domainos.dev/ru/changes.html). Как под игрой работают планировщик Windows и прерывания, с условиями замеров: [статьи](https://domainos.dev/ru/articles.html).
 
 Domain OS делается вместе с **Zero Unflesh (zero_wake)**, совладельцем Domain OS и владельцем AerialOS.

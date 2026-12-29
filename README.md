@@ -17,6 +17,6 @@ I write Domain OS, a playbook for Windows 11 Pro (25H2, 26H2), and the two progr
 + HwSchMode = 2
 ```
 
-Each change is published like this, with the reason, the check and the undo: [all changes](https://domainos.dev/changes.html). How the Windows scheduler, interrupts and the mouse path work under a game, with the test conditions: [articles](https://domainos.dev/articles.html).
+Each change is published like this, with the reason, the check and the undo: [all changes](https://domainos.dev/changes.html). How the Windows scheduler and interrupts work under a game, with the test conditions: [articles](https://domainos.dev/articles.html).
 
 Domain OS is made together with **Zero Unflesh (zero_wake)**, co-owner of Domain OS and owner of AerialOS.
